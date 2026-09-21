@@ -1,7 +1,7 @@
 Package: csmweather
 Type: Package
 Title: Utilities for preparing weather data for use with cropping system models
-Version: 0.0.0.9002
+Version: 0.0.0.9003
 Author: Phillip D. Alderman
 Maintainer: Phillip D. Alderman <phillip.alderman@okstate.edu>
 Description: More about what it does (maybe more than one line)
