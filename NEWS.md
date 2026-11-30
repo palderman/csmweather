@@ -1,4 +1,6 @@
-# csmweather (development version)
+# csmweather 0.0.0.9003
+
+- Adding functions for calculating short and tall crop reference evapotranspiration
 
 # csmweather 0.0.0.9002
 
